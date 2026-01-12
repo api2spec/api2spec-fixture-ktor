@@ -1,0 +1,20 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+
+  dev:
+    image: gradle:8-jdk21-alpine
+    ports:
+      - "8080:8080"
+    volumes:
+      - .:/app
+      - gradle-cache:/home/gradle/.gradle
+    working_dir: /app
+    command: sh
+    stdin_open: true
+    tty: true
+
+volumes:
+  gradle-cache:
