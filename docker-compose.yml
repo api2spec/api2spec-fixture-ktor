@@ -16,5 +16,13 @@ services:
     stdin_open: true
     tty: true
 
+  test:
+    image: gradle:8-jdk21-alpine
+    volumes:
+      - .:/app
+      - gradle-cache:/home/gradle/.gradle
+    working_dir: /app
+    command: gradle test --no-daemon
+
 volumes:
   gradle-cache:
