@@ -1,7 +1,39 @@
+# Build outputs
+target/
 build/
+out/
+
+# Compiled classes
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+!gradle-wrapper.jar
+
+# Gradle
 .gradle/
+gradle-app.setting
+
+# IDE - IntelliJ
 .idea/
 *.iml
+*.ipr
+*.iws
+
+# IDE - VS Code
+.vscode/
+
+# OS
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
 
 # Claude Code
 .claude/
